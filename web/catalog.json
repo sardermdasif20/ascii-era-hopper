@@ -1,0 +1,112 @@
+[
+  {
+    "id": "clay-receipt",
+    "title": "Clay Receipt",
+    "era": "c. 1750 BCE",
+    "category": "Memes",
+    "accent": "#e9ab74",
+    "description": "A customer complaint gets pressed into clay. Suddenly the two-star review has a four-thousand-year shelf life.",
+    "inspiration": "An imagined receipt inspired by a real clay tablet about a copper deal in ancient Mesopotamia.",
+    "technique": "Layered relief, wedge impressions, and a moving raking light.",
+    "poster": 0.45
+  },
+  {
+    "id": "the-sun-blinked",
+    "title": "The Sun Blinked",
+    "era": "585 BCE",
+    "category": "History",
+    "accent": "#ff945e",
+    "description": "The day goes dark. A ring of fire hangs over the valley, then the sun slips back into view.",
+    "inspiration": "An imagined landscape for the eclipse traditionally associated with 585 BCE in Anatolia.",
+    "technique": "Radial corona filaments, layered terrain, and a moving eclipse mask.",
+    "poster": 0.47
+  },
+  {
+    "id": "vesuvian-sky",
+    "title": "Vesuvian Sky",
+    "era": "79 CE",
+    "category": "History",
+    "accent": "#f282aa",
+    "description": "Beyond the roofline, an ash column rises, spreads, and turns the afternoon violet.",
+    "inspiration": "A stylized landscape inspired by the eruption of Mount Vesuvius in 79 CE.",
+    "technique": "Layered ash plumes, drifting particles, and a silhouette skyline.",
+    "poster": 0.60
+  },
+  {
+    "id": "snail-court",
+    "title": "Snail Court",
+    "era": "c. 1300",
+    "category": "Memes",
+    "accent": "#c6d783",
+    "description": "A snail enters court to dispute a speeding ticket. The hearing is moving about as fast as you’d expect.",
+    "inspiration": "An original joke inspired by the snails found in medieval manuscript margins.",
+    "technique": "A rotating spiral shell, animated eyestalks, and stamped margin ornaments.",
+    "poster": 0.55
+  },
+  {
+    "id": "the-first-lift",
+    "title": "The First Lift",
+    "era": "1783",
+    "category": "History",
+    "accent": "#f2c27e",
+    "description": "A balloon climbs past the chimney tops, carrying a small basket into a very large sky.",
+    "inspiration": "An imagined view inspired by the first crewed free balloon flight in Paris in 1783.",
+    "technique": "Curved fabric ribs, a pendulum basket, and parallax clouds.",
+    "poster": 0.48
+  },
+  {
+    "id": "midnight-frequency",
+    "title": "Midnight Frequency",
+    "era": "1920s",
+    "category": "Objects",
+    "accent": "#9fe1d4",
+    "description": "A radio dial wanders through the static. For a moment, a distant signal comes in clear.",
+    "inspiration": "An invented wooden receiver from the early broadcast era.",
+    "technique": "Concentric tuning scales, cabinet shading, and a pulsing signal trace.",
+    "poster": 0.51
+  },
+  {
+    "id": "lunar-postcard",
+    "title": "Lunar Postcard",
+    "era": "1969",
+    "category": "History",
+    "accent": "#aad0fc",
+    "description": "Earth edges above a cratered horizon in a postcard imagined from the first Moon landing era.",
+    "inspiration": "A fictional lunar view inspired by the crewed Moon landing in 1969.",
+    "technique": "A shaded globe, seeded craters, and a slow horizon reveal.",
+    "poster": 0.59
+  },
+  {
+    "id": "dial-up-aquarium",
+    "title": "Dial-up Aquarium",
+    "era": "1996",
+    "category": "Memes",
+    "accent": "#81e6e2",
+    "description": "The modem finally connects. The fish are online and immediately ask to be fed.",
+    "inspiration": "An original dial-up joke in a fictional desktop interface.",
+    "technique": "CRT scan lines, schooling sprites, and a timed connection sequence.",
+    "poster": 0.61
+  },
+  {
+    "id": "vending-oracle",
+    "title": "Vending Oracle",
+    "era": "Present day",
+    "category": "Objects",
+    "accent": "#ed9dc6",
+    "description": "The vending machine knows your future. It still wants exact change.",
+    "inspiration": "An invented street-corner machine dispensing fortunes after dark.",
+    "technique": "Neon spill, a falling fortune slip, and rain in two depth layers.",
+    "poster": 0.64
+  },
+  {
+    "id": "buffering-possum",
+    "title": "Buffering Possum",
+    "era": "Present day",
+    "category": "Memes",
+    "accent": "#bfafff",
+    "description": "The possum saw your message. Its reply is currently at 99 percent.",
+    "inspiration": "An original reaction meme with a hand-built possum and a doomed progress bar.",
+    "technique": "Layered fur, blinking eyes, and an intentionally stalled loading bar.",
+    "poster": 0.68
+  }
+]

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ten original ASCII animations from the ancient world to the extremely online.">
+  <title>ASCII Era Hopper — ASCII in motion</title>
+  <link rel="icon" href="icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="archive.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner shell">
+      <a class="wordmark" href="./" aria-label="ASCII Era Hopper home"><span class="mark" aria-hidden="true">✳</span> ASCII ERA HOPPER</a>
+      <nav aria-label="Main navigation">
+        <a href="#collection">Collection</a>
+        <a href="ascii-era-hopper-source.zip" download>Source <span aria-hidden="true">↓</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="intro" aria-labelledby="archive-title">
+      <div>
+        <p class="kicker"><span class="kicker-line"></span> ASCII IN MOTION</p>
+        <h1 id="archive-title">ASCII Era Hopper<span>.</span></h1>
+      </div>
+      <p class="intro-copy">Ten animated stories from the ancient world to the extremely online. Drawn with letters, numbers, and symbols.</p>
+    </section>
+
+    <section id="player" class="feature" aria-labelledby="scene-title" tabindex="-1">
+      <div class="viewer">
+        <div class="picture">
+          <video id="movie" muted playsinline loop preload="metadata"
+                 poster="media/the-sun-blinked.png" aria-label="The Sun Blinked animation"></video>
+          <div class="picture-corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="transport" aria-label="Animation controls">
+          <button type="button" class="icon-button" id="toggle" aria-label="Play animation" title="Play animation"><span class="play-icon" aria-hidden="true"></span></button>
+          <button type="button" class="icon-button restart" id="restart" aria-label="Restart animation" title="Restart animation">↺</button>
+          <span id="elapsed" aria-hidden="true">0:00</span>
+          <input type="range" id="seek" min="0" max="8" value="0" step=".05" aria-label="Animation position">
+          <span id="duration" aria-hidden="true">0:08</span>
+          <button type="button" class="save-button" id="save">Save frame <span aria-hidden="true">↓</span></button>
+        </div>
+        <p class="media-status" id="media-status" role="status" hidden></p>
+      </div>
+
+      <div class="feature-copy">
+        <div class="scene-status"><span id="scene-index">02 / 10</span><span id="scene-category">History</span></div>
+        <div class="scene-description" aria-live="polite">
+          <p class="scene-era" id="scene-era">585 BCE</p>
+          <h2 id="scene-title">The Sun Blinked</h2>
+          <p id="scene-summary">The day goes dark. A ring of fire hangs over the valley, then the sun slips back into view.</p>
+        </div>
+        <details id="scene-details">
+          <summary>About this piece</summary>
+          <p id="scene-inspiration"></p>
+          <p id="scene-technique"></p>
+          <a id="scene-text" href="media/the-sun-blinked.txt" download>Download ASCII text <span aria-hidden="true">↓</span></a>
+        </details>
+        <div class="browse">
+          <button type="button" id="previous"><span aria-hidden="true">←</span> Previous</button>
+          <button type="button" id="next">Next <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="collection" class="collection" aria-labelledby="index-title">
+      <div class="collection-heading">
+        <div>
+          <p class="kicker" id="piece-count" aria-live="polite">10 WORKS</p>
+          <h2 id="index-title">The collection</h2>
+        </div>
+        <div class="index-controls">
+          <div class="filters" role="group" aria-label="Filter the collection">
+            <button type="button" data-filter="All" aria-pressed="true">All</button>
+            <button type="button" data-filter="History" aria-pressed="false">History</button>
+            <button type="button" data-filter="Objects" aria-pressed="false">Objects</button>
+            <button type="button" data-filter="Memes" aria-pressed="false">Memes</button>
+          </div>
+          <button type="button" id="shuffle"><span aria-hidden="true">⤨</span> Surprise me</button>
+        </div>
+      </div>
+      <div class="scene-grid" id="scene-grid"></div>
+      <noscript><p>Enable JavaScript to browse the collection, or <a href="ascii-era-hopper-source.zip" download>download the Python source</a>.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="shell">
+    <a class="wordmark" href="./"><span class="mark" aria-hidden="true">✳</span> ASCII ERA HOPPER</a>
+    <p>Original artwork and source dedicated under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</p>
+    <a href="https://github.com/JIN2-ASCII/-JIN2-ASCII">Inspired by JIN2 <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>
