@@ -1,6 +1,6 @@
 # ASCII Era Hopper
 
-Ten original animations made from ASCII letters, numbers, and symbols. Python draws each scene from procedural shapes and turns its light and color into a 112 × 50 character grid. The gallery plays the eight-second loops and lets you save a frame as PNG or download a plain-text still.
+Seventeen original animations made from ASCII letters, numbers, and symbols. Python draws each scene from procedural shapes and turns its light and color into a 112 × 50 character grid. The gallery plays the eight-second loops and lets you save a frame as PNG or download a plain-text still.
 
 | Work | Setting | Python scene |
 | --- | --- | --- |
@@ -15,6 +15,18 @@ Ten original animations made from ASCII letters, numbers, and symbols. Python dr
 | Vending Oracle | Present day | [Scene](works/vending_oracle.py) |
 | Buffering Possum | Present day | [Scene](works/buffering_possum.py) |
 
+## 2026 memes
+
+| Work | Meme inspiration | Python scene |
+| --- | --- | --- |
+| Reset to 2016 | [The Great Meme Reset of 2026](https://knowyourmeme.com/memes/the-great-meme-reset-of-2026) | [Scene](works/reset_to_2016.py) |
+| Plush Passenger | [Punch the Monkey](https://knowyourmeme.com/memes/punch-the-monkey-ichikawa-city-zoo) | [Scene](works/plush_passenger.py) |
+| Shape Return Desk | [The Shape Store](https://knowyourmeme.com/memes/the-shape-store-ai-video) | [Scene](works/shape_return_desk.py) |
+| Aero Yam | [Frutiger Aero Yams](https://knowyourmeme.com/memes/frutiger-aero-yams) | [Scene](works/aero_yam.py) |
+| Paw Request | [Snow Leopard Paws at You](https://knowyourmeme.com/memes/snow-leopard-paws-at-you) | [Scene](works/paw_request.py) |
+| Jovian Voicemail | [Jupiter Incident 2011](https://knowyourmeme.com/memes/jupiter-incident-2011) | [Scene](works/jovian_voicemail.py) |
+| Third Kind of Number | [Pleccative Numbers](https://knowyourmeme.com/memes/pleccative-numbers) | [Scene](works/third_kind_of_number.py) |
+
 ## Open the gallery
 
 The complete download includes the rendered media. Serve the gallery with Python and visit [localhost:3000](http://localhost:3000).
@@ -23,7 +35,7 @@ The complete download includes the rendered media. Serve the gallery with Python
 python -m http.server 3000 --directory web
 ```
 
-The left and right arrow keys move between works while the player has focus. Animations start paused when the browser requests reduced motion. You can play them using the Play button.
+Choose **2026** in the collection to see the seven newest loops. The left and right arrow keys move between works while the player has focus. Animations start paused when the browser requests reduced motion. You can play them using the Play button.
 
 ## Render a piece
 

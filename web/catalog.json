@@ -30,7 +30,7 @@
     "description": "Beyond the roofline, an ash column rises, spreads, and turns the afternoon violet.",
     "inspiration": "A stylized landscape inspired by the eruption of Mount Vesuvius in 79 CE.",
     "technique": "Layered ash plumes, drifting particles, and a silhouette skyline.",
-    "poster": 0.60
+    "poster": 0.6
   },
   {
     "id": "snail-court",
@@ -108,5 +108,96 @@
     "inspiration": "An original reaction meme with a hand-built possum and a doomed progress bar.",
     "technique": "Layered fur, blinking eyes, and an intentionally stalled loading bar.",
     "poster": 0.68
+  },
+  {
+    "id": "reset-to-2016",
+    "title": "Reset to 2016",
+    "era": "2026",
+    "category": "Memes",
+    "accent": "#9ffcba",
+    "description": "A floppy disk boots up 2016. The old internet comes back, and the Wi-Fi is immediately worse.",
+    "inspiration": "The Great Meme Reset was proposed in 2025 as a return to 2010s meme culture on January 1, 2026.",
+    "technique": "A perspective grid, CRT scan lines, and a floppy disk that boots a year backward.",
+    "poster": 0.58,
+    "meme": "The Great Meme Reset of 2026",
+    "source": "https://knowyourmeme.com/memes/the-great-meme-reset-of-2026"
+  },
+  {
+    "id": "plush-passenger",
+    "title": "Plush Passenger",
+    "era": "2026",
+    "category": "Memes",
+    "accent": "#ffc088",
+    "description": "A little macaque hugs a stuffed moon. Even the fireflies give them space.",
+    "inspiration": "Punch, a young macaque at Ichikawa City Zoo, went viral in February 2026 for carrying a plush companion.",
+    "technique": "Layered fur, a squash-and-stretch hug, and fireflies drifting through the canopy.",
+    "poster": 0.57,
+    "meme": "Punch the Monkey",
+    "source": "https://knowyourmeme.com/memes/punch-the-monkey-ichikawa-city-zoo"
+  },
+  {
+    "id": "shape-return-desk",
+    "title": "Shape Return Desk",
+    "era": "2026",
+    "category": "Memes",
+    "accent": "#e7a5ff",
+    "description": "A cube tries to return itself. The clerk needs three more sides of identification.",
+    "inspiration": "The Shape Store, a surreal fictional shop from an AI video, became a meme in March 2026.",
+    "technique": "A perspective showroom, projected polyhedra, and a rotating merchandise return.",
+    "poster": 0.58,
+    "meme": "The Shape Store",
+    "source": "https://knowyourmeme.com/memes/the-shape-store-ai-video"
+  },
+  {
+    "id": "aero-yam",
+    "title": "Aero Yam",
+    "era": "2026",
+    "category": "Memes",
+    "accent": "#85ead3",
+    "description": "A glossy purple yam floats through a desktop paradise. Of course it has its own update channel.",
+    "inspiration": "Frutiger Aero Yams spread in October and November 2026, turning nostalgia for glossy desktop design into a vegetable joke.",
+    "technique": "A shaded tuber, layered hills, drifting glass bubbles, and a moving specular highlight.",
+    "poster": 0.63,
+    "meme": "Frutiger Aero Yams",
+    "source": "https://knowyourmeme.com/memes/frutiger-aero-yams"
+  },
+  {
+    "id": "paw-request",
+    "title": "Paw Request",
+    "era": "2026",
+    "category": "Memes",
+    "accent": "#b8dcff",
+    "description": "A snow leopard taps the glass to ask if anyone’s online. Nobody has the nerve to leave it on read.",
+    "inspiration": "The Snow Leopard Paws at You reaction format spread in late October and November 2026.",
+    "technique": "Seeded rosettes, a reaching forepaw, and ripples that travel across the glass.",
+    "poster": 0.59,
+    "meme": "Snow Leopard Paws at You",
+    "source": "https://knowyourmeme.com/memes/snow-leopard-paws-at-you"
+  },
+  {
+    "id": "jovian-voicemail",
+    "title": "Jovian Voicemail",
+    "era": "2026",
+    "category": "Memes",
+    "accent": "#ffc18f",
+    "description": "A probe flies past Jupiter. Its last transmission asks whether anyone validated its parking.",
+    "inspiration": "The fictional Jupiter Incident 2011 spread on TikTok in November 2026 through mock black-box recordings.",
+    "technique": "A banded gas giant, a moving probe, and a narrow-band waveform that breaks up on the far side.",
+    "poster": 0.58,
+    "meme": "Jupiter Incident 2011",
+    "source": "https://knowyourmeme.com/memes/jupiter-incident-2011"
+  },
+  {
+    "id": "third-kind-of-number",
+    "title": "Third Kind of Number",
+    "era": "2026",
+    "category": "Memes",
+    "accent": "#edbcff",
+    "description": "Positive, negative, and the number that has to go sideways to get to work.",
+    "inspiration": "Pleccative numbers, a joke about inventing a third type of number, appeared in late November and spread in December 2026.",
+    "technique": "A chalkboard number line opens into a second dimension, with numbered points travelling sideways.",
+    "poster": 0.63,
+    "meme": "Pleccative Numbers",
+    "source": "https://knowyourmeme.com/memes/pleccative-numbers"
   }
 ]

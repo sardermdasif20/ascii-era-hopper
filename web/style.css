@@ -140,6 +140,9 @@ summary { color: var(--paper); cursor: pointer; padding: 12px 0; }
 summary::marker { color: var(--scene-accent); }
 details p { margin: 0 0 8px; }
 details a { display: inline-block; margin-bottom: 9px; color: var(--scene-accent); }
+details a[hidden] { display: none; }
+details a + a { margin-left: 9px; }
+details a[hidden] + a { margin-left: 0; }
 details a:hover { text-decoration: underline; }
 .browse {
   display: grid;

@@ -10,6 +10,7 @@ const duration = document.querySelector("#duration");
 const save = document.querySelector("#save");
 const statusLine = document.querySelector("#media-status");
 const grid = document.querySelector("#scene-grid");
+const memeSource = document.querySelector("#scene-source");
 const filters = [...document.querySelectorAll("[data-filter]")];
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const media = (piece, extension) => `media/${piece.id}.${extension}`;
@@ -45,7 +46,8 @@ function updateControls() {
 }
 
 function visiblePieces() {
-  return catalog.filter(piece => filter === "All" || piece.category === filter);
+  if (filter === "All") return catalog;
+  return catalog.filter(piece => filter === "2026" ? piece.era === filter : piece.category === filter);
 }
 
 function showMediaError() {
@@ -99,6 +101,11 @@ function showArtwork(index, { jump = false, focus = false } = {}) {
     document.querySelector("#scene-inspiration").textContent = piece.inspiration;
     document.querySelector("#scene-technique").textContent = piece.technique;
     document.querySelector("#scene-text").href = media(piece, "txt");
+    memeSource.hidden = !piece.source;
+    if (piece.source) {
+      memeSource.href = piece.source;
+      memeSource.firstChild.textContent = piece.meme + " ";
+    }
     document.querySelector("#scene-details").open = false;
     movie.setAttribute("aria-label", `${piece.title} animation`);
     loadMovie(piece);
@@ -245,7 +252,7 @@ fetch("catalog.json")
   })
   .then(pieces => {
     catalog = pieces;
-    showArtwork(catalog.findIndex(piece => piece.id === "the-sun-blinked"));
+    showArtwork(catalog.findIndex(piece => piece.id === player.dataset.featured));
     updateGrid();
   })
   .catch(error => {
