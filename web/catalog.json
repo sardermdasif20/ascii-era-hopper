@@ -199,5 +199,45 @@
     "poster": 0.63,
     "meme": "Pleccative Numbers",
     "source": "https://knowyourmeme.com/memes/pleccative-numbers"
+  },
+  {
+    "id": "barishal-dawn",
+    "title": "Barishal at Dawn",
+    "era": "Present day",
+    "location": "Barishal, Bangladesh",
+    "category": "Landscapes",
+    "accent": "#ffd096",
+    "description": "A wooden boat slips across the Kirtankhola as sunrise catches the water and the palms on the far bank.",
+    "inspiration": "An imagined dawn on the Kirtankhola River beside Barishal in southern Bangladesh.",
+    "technique": "Layered shoreline silhouettes, a moving oar, and animated gold-and-teal reflections.",
+    "poster": 0.44,
+    "reference": "Kirtankhola River",
+    "source": "https://en.banglapedia.org/index.php/Kirtankhola_River"
+  },
+  {
+    "id": "meowl",
+    "title": "Meowl",
+    "era": "2025",
+    "category": "Memes",
+    "accent": "#e9abdf",
+    "description": "A cat-owl wakes under a crescent moon, stretches its wings, and acts like you woke it up.",
+    "inspiration": "The Meowl cat-owl edits date to 2013 and resurfaced on social media in 2024 and 2025.",
+    "technique": "Layered feathers, a wing stretch, and a slow blink in a moonlit canopy.",
+    "poster": 0.61,
+    "meme": "Meowl",
+    "source": "https://knowyourmeme.com/memes/meowl"
+  },
+  {
+    "id": "aura-farming",
+    "title": "Aura Farming",
+    "era": "2025",
+    "category": "Memes",
+    "accent": "#ffca81",
+    "description": "Twelve paddlers keep time while the dancer on the bow racks up aura points.",
+    "inspiration": "An invented crew and dance inspired by the 2025 Indonesian boat-racing meme and the Pacu Jalur tradition in Riau.",
+    "technique": "A tracking shot, staggered paddle strokes, and a ring of sparks that follows the dancer.",
+    "poster": 0.53,
+    "meme": "Indonesian Boat Racing Kid",
+    "source": "https://knowyourmeme.com/memes/indonesian-boat-racing-kid"
   }
 ]

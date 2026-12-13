@@ -10,7 +10,7 @@ const duration = document.querySelector("#duration");
 const save = document.querySelector("#save");
 const statusLine = document.querySelector("#media-status");
 const grid = document.querySelector("#scene-grid");
-const memeSource = document.querySelector("#scene-source");
+const pieceSource = document.querySelector("#scene-source");
 const filters = [...document.querySelectorAll("[data-filter]")];
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const media = (piece, extension) => `media/${piece.id}.${extension}`;
@@ -95,16 +95,16 @@ function showArtwork(index, { jump = false, focus = false } = {}) {
     document.documentElement.style.setProperty("--scene-accent", piece.accent);
     document.querySelector("#scene-index").textContent = `${String(current + 1).padStart(2, "0")} / ${catalog.length}`;
     document.querySelector("#scene-category").textContent = piece.category;
-    document.querySelector("#scene-era").textContent = piece.era;
+    document.querySelector("#scene-era").textContent = piece.location ?? piece.era;
     document.querySelector("#scene-title").textContent = piece.title;
     document.querySelector("#scene-summary").textContent = piece.description;
     document.querySelector("#scene-inspiration").textContent = piece.inspiration;
     document.querySelector("#scene-technique").textContent = piece.technique;
     document.querySelector("#scene-text").href = media(piece, "txt");
-    memeSource.hidden = !piece.source;
+    pieceSource.hidden = !piece.source;
     if (piece.source) {
-      memeSource.href = piece.source;
-      memeSource.firstChild.textContent = piece.meme + " ";
+      pieceSource.href = piece.source;
+      pieceSource.firstChild.textContent = (piece.reference ?? piece.meme) + " ";
     }
     document.querySelector("#scene-details").open = false;
     movie.setAttribute("aria-label", `${piece.title} animation`);
@@ -139,7 +139,7 @@ function markupCard(piece) {
   const meta = document.createElement("span");
   meta.className = "card-data";
   const era = document.createElement("span");
-  era.textContent = piece.era;
+  era.textContent = piece.location ?? piece.era;
   const category = document.createElement("span");
   category.textContent = piece.category;
   meta.append(era, category);

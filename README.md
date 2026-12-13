@@ -1,6 +1,6 @@
 # ASCII Era Hopper
 
-Seventeen original animations made from ASCII letters, numbers, and symbols. Python draws each scene from procedural shapes and turns its light and color into a 112 × 50 character grid. The gallery plays the eight-second loops and lets you save a frame as PNG or download a plain-text still.
+Twenty original animations made from ASCII letters, numbers, and symbols. Python draws each scene from procedural shapes and turns its light and color into a 112 × 50 character grid. The gallery plays the eight-second loops and lets you save a frame as PNG or download a plain-text still.
 
 | Work | Setting | Python scene |
 | --- | --- | --- |
@@ -27,6 +27,14 @@ Seventeen original animations made from ASCII letters, numbers, and symbols. Pyt
 | Jovian Voicemail | [Jupiter Incident 2011](https://knowyourmeme.com/memes/jupiter-incident-2011) | [Scene](works/jovian_voicemail.py) |
 | Third Kind of Number | [Pleccative Numbers](https://knowyourmeme.com/memes/pleccative-numbers) | [Scene](works/third_kind_of_number.py) |
 
+## Barishal, Meowl, and Aura Farming
+
+| Work | Place or meme inspiration | Python scene |
+| --- | --- | --- |
+| Barishal at Dawn | [Kirtankhola River, Barishal, Bangladesh](https://en.banglapedia.org/index.php/Kirtankhola_River) | [Scene](works/barishal_dawn.py) |
+| Meowl | [Meowl](https://knowyourmeme.com/memes/meowl) | [Scene](works/meowl.py) |
+| Aura Farming | [Indonesian Boat Racing Kid](https://knowyourmeme.com/memes/indonesian-boat-racing-kid) | [Scene](works/aura_farming.py) |
+
 ## Open the gallery
 
 The complete download includes the rendered media. Serve the gallery with Python and visit [localhost:3000](http://localhost:3000).
@@ -35,7 +43,7 @@ The complete download includes the rendered media. Serve the gallery with Python
 python -m http.server 3000 --directory web
 ```
 
-Choose **2026** in the collection to see the seven newest loops. The left and right arrow keys move between works while the player has focus. Animations start paused when the browser requests reduced motion. You can play them using the Play button.
+Choose **2026** in the collection for the seven loops inspired by that year’s memes, or **Landscapes** for Barishal at Dawn. The left and right arrow keys move between works while the player has focus. Animations start paused when the browser requests reduced motion. You can play them using the Play button.
 
 ## Render a piece
 
