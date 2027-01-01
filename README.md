@@ -1,5 +1,11 @@
 # ASCII Era Hopper
 
+[![gallery](https://github.com/sardermdasif20/ascii-era-hopper/actions/workflows/gallery.yml/badge.svg)](https://github.com/sardermdasif20/ascii-era-hopper/actions/workflows/gallery.yml)
+
+**[Watch the live gallery](https://sardermdasif20.github.io/ascii-era-hopper/)**
+
+[![The gallery playing Barishal at Dawn](docs/gallery.jpg)](https://sardermdasif20.github.io/ascii-era-hopper/)
+
 Twenty original animations made from ASCII letters, numbers, and symbols. Python draws each scene from procedural shapes and turns its light and color into a 112 × 50 character grid. The gallery plays the eight-second loops and lets you save a frame as PNG or download a plain-text still.
 
 | Work | Setting | Python scene |
